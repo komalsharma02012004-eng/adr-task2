@@ -1,6 +1,6 @@
 # ADR Reporting & Documentation (Task 2)
 
-**Name:** [your name], B.Pharm, DIPSAR
+**Name:** [Komal Sharma], B.Pharm, DIPSAR
 
 ## Suspected ADR Reporting Form
 
